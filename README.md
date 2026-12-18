@@ -1,4 +1,7 @@
 # Boost make.fun posts
 
-Four quote posts boosting @makefunai stories. Bounty: https://make.fun/bounty/boost-x-daily-20261217-2000
+![make.fun](https://make.fun/badge/boost-x-daily-20261217-2000.svg)
+![rank](https://make.fun/badge/boost-x-daily-20261217-2000/rank.svg)
+![reward](https://make.fun/badge/boost-x-daily-20261217-2000/geweipengchn/boost-x-daily-20261218/reward.svg)
 
+Four quote posts boosting @makefunai stories. Bounty: https://make.fun/bounty/boost-x-daily-20261217-2000
